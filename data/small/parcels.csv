@@ -1,9 +1,0 @@
-name,weight,deadline,value,customer_id
-Urgent Box,5,1,200,1
-Heavy Electronics,10,5,150,2
-Documents,2,10,80,3
-Gift,3,3,120,4
-Fragile,1,20,90,5
-Food,4,8,70,6
-Clothes,6,12,100,7
-Books,2,15,60,8
